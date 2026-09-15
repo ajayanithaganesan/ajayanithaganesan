@@ -81,7 +81,7 @@ workflows - S3 incident archiving and scheduled CSV reporting -
 CloudWatch custom metrics for operational observability - GitHub Actions
 CI/CD for automated deployment
 
-🔗 [View AIOps Project](https://github.com/ajayanithaganesan)
+🔗 [View AIOps Project](https://github.com/ajayanithaganesan/AIOps-Recommendation-and-Incident-Management-Dashboard)
 
 ------------------------------------------------------------------------
 
@@ -102,7 +102,7 @@ monitoring dashboard deployed on AWS Elastic Beanstalk - Distributed
 processing benchmark achieving up to **1.76× speedup**
 
 🔗 [View Cryptometry
-Project](https://github.com/ajayanithaganesan/Scalable_Cloud_Programming_CA)
+Project](https://github.com/ajayanithaganesan/Cryptometry-Real-Time-Crypto-Contagion-Liquidity-Monitor-using-Lambda-Architecture-on-AWS)
 
 ------------------------------------------------------------------------
 
@@ -122,7 +122,7 @@ maintainability scanning - AWS Elastic Beanstalk deployment - CSRF
 protection, RBAC, input validation and secure secrets management
 
 🔗 [View Expense Management
-Project](https://github.com/ajayanithaganesan/expense-management-system)
+Project](https://github.com/ajayanithaganesan/End-to-End-DevSecOps-Pipeline-for-cloud-based-Employee-Expense-Management-System-on-AWS)
 
 ------------------------------------------------------------------------
 
