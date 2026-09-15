@@ -1,187 +1,53 @@
 # Hi, I'm Ajay Anitha Ganesan 👋
 
-### Cloud & DevOps Engineer \| AWS \| VMware \| Automation \| AI/AIOps
+### Cloud & DevOps Engineer | AWS | VMware | Automation | AI/AIOps
 
-I'm a Cloud Computing postgraduate with **5+ years of enterprise
-infrastructure experience**, specialising in **VMware, VDI/Horizon,
-cloud infrastructure, automation and technical support**. I'm currently
-expanding my cloud engineering capabilities through hands-on work with
-**AWS, DevOps, serverless architectures, data engineering and AI-powered
-automation**.
+Cloud Computing postgraduate with **5+ years of enterprise IT infrastructure experience**, specialising in VMware, VDI, automation and technical support. Currently focused on **AWS, Cloud Engineering, DevOps, DevSecOps, Data Engineering and AI/AIOps**.
 
-I enjoy turning operational problems into **automated, scalable and
-observable cloud solutions**.
+## 🛠️ Tech Stack
 
-------------------------------------------------------------------------
+**Cloud:** AWS, Azure  
+**DevOps:** Git, GitHub Actions, CI/CD, Docker, DevSecOps  
+**AWS:** Lambda, EC2, S3, DynamoDB, Kinesis, SQS, SNS, CloudWatch, EMR  
+**Programming:** Python, PowerShell, Bash, JavaScript  
+**Data:** Apache Spark, PySpark, Real-Time Streaming  
+**AI:** Generative AI, LLMs, Ollama, FastAPI, Copilot Studio  
+**Infrastructure:** VMware vSphere, Horizon, VDI/HVD, Active Directory
 
-## 🚀 What I Do
+## 🚀 Featured Projects
 
--   ☁️ Design and build **AWS cloud and serverless solutions**
--   🔄 Build **CI/CD pipelines and DevSecOps workflows**
--   📊 Develop **real-time data processing and analytics platforms**
--   🤖 Explore **AI/AIOps and intelligent IT automation**
--   ⚙️ Automate infrastructure and support operations using **Python &
-    PowerShell**
--   🖥️ Bring enterprise experience in **VMware vSphere, Horizon and
-    VDI**
--   🔍 Focus on monitoring, incident management, troubleshooting and
-    reliability
+### 🤖 Sapphire — AI-Powered HVD Support Chatbot
+AI-enabled enterprise support solution built with **Microsoft Copilot Studio, Power Automate, PowerShell and ServiceNow** to provide context-aware HVD support, automate troubleshooting/self-healing actions and streamline incident ticket creation, escalation and resolution.
 
-------------------------------------------------------------------------
+**Copilot Studio · Power Automate · PowerShell · ServiceNow · AI Automation**
 
-## 🛠️ Technical Skills
+### 🤖 AIOps Incident Management Platform
+Serverless AWS platform for **AI-assisted incident triage, severity classification, automated escalation, failure recovery and operational reporting**.
 
-### ☁️ Cloud & AWS
+**Lambda · DynamoDB · S3 · SQS · SNS · CloudWatch · EventBridge · Python · Ollama · GitHub Actions**
 
-`AWS` `EC2` `S3` `Lambda` `DynamoDB` `Kinesis` `SQS` `SNS` `CloudWatch`
-`EventBridge` `EMR` `Elastic Beanstalk` `Systems Manager`
+### 📈 Cryptometry — Real-Time Crypto Analytics
+Real-time cryptocurrency contagion and liquidity monitoring platform using **Lambda Architecture**, combining live Binance trade streams with **282.5M+ historical records** processed using Apache Spark on AWS EMR.
 
-### 🔄 DevOps & DevSecOps
+**Kinesis · Lambda · DynamoDB · S3 · EMR · PySpark · Elastic Beanstalk**
 
-`Git` `GitHub` `GitHub Actions` `CI/CD` `Docker` `Pylint` `SonarQube`
-`Infrastructure Automation`
+### 🔐 Employee Expense Management — DevSecOps
+Django-based expense management platform deployed on AWS with automated **CI/CD, security scanning and code-quality analysis**.
 
-### 💻 Programming & Automation
+**Django · Python · AWS Elastic Beanstalk · GitHub Actions · SonarQube · Pylint**
 
-`Python` `PowerShell` `Bash` `JavaScript` `HTML` `CSS`
+## 🎓 Certifications & Education
 
-### 📊 Data & Distributed Processing
+- 🏆 AWS Certified Solutions Architect – Associate
+- ☁️ Microsoft Azure Fundamentals
+- 🤖 Microsoft Azure AI Fundamentals
+- 🎓 MSc Cloud Computing — National College of Ireland
 
-`Apache Spark` `PySpark` `Real-Time Streaming` `Data Pipelines`
-`DynamoDB` `S3` `Parquet`
+## 📫 Connect
 
-### 🤖 AI & AIOps
+💼 [LinkedIn](https://www.linkedin.com/in/agajayofficial/)  
+🐙 [GitHub](https://github.com/ajayanithaganesan)
 
-`Generative AI` `LLM` `Ollama` `FastAPI` `Microsoft Copilot Studio`
-`Power Automate` `AI Automation` `Incident Triage`
-
-### 🖥️ Enterprise Infrastructure
-
-`VMware vSphere` `VMware Horizon` `VDI/HVD` `Active Directory`
-`Windows Server` `FSLogix` `ProfileUnity` `ServiceNow`
-
-------------------------------------------------------------------------
-
-## ⭐ Featured Projects
-
-### 🤖 AIOps Incident Management & Recommendation Platform
-
-**AWS Lambda \| DynamoDB \| S3 \| SQS \| SNS \| CloudWatch \|
-EventBridge \| Python \| Ollama \| GitHub Actions**
-
-A serverless AIOps platform that analyses operational logs, creates
-structured incidents, performs AI-assisted triage, escalates incidents
-and maintains the incident lifecycle.
-
-Key capabilities: - AI-assisted incident analysis with severity,
-root-cause and remediation recommendations - Serverless backend using
-AWS Lambda and DynamoDB - SNS escalation for high/medium severity
-incidents - SQS failure queue with controlled retry and recovery
-workflows - S3 incident archiving and scheduled CSV reporting -
-CloudWatch custom metrics for operational observability - GitHub Actions
-CI/CD for automated deployment
-
-🔗 [View AIOps Project](https://github.com/ajayanithaganesan/AIOps-Recommendation-and-Incident-Management-Dashboard)
-
-------------------------------------------------------------------------
-
-### 📈 Cryptometry --- Real-Time Crypto Contagion & Liquidity Monitor
-
-**AWS Kinesis \| Lambda \| DynamoDB \| S3 \| EMR \| Apache Spark \|
-PySpark \| Elastic Beanstalk**
-
-A cloud-native real-time cryptocurrency analytics platform built around
-the **Lambda Architecture** pattern.
-
-Key capabilities: - Live Binance WebSocket trade ingestion - Amazon
-Kinesis streaming pipeline - AWS Lambda speed layer with DynamoDB -
-Apache Spark on AWS EMR for **282.5M+ historical trade records** -
-Historical OHLCV, VWAP, volatility and liquidity baseline generation -
-Real-time comparison against historical market behaviour - Interactive
-monitoring dashboard deployed on AWS Elastic Beanstalk - Distributed
-processing benchmark achieving up to **1.76× speedup**
-
-🔗 [View Cryptometry
-Project](https://github.com/ajayanithaganesan/Cryptometry-Real-Time-Crypto-Contagion-Liquidity-Monitor-using-Lambda-Architecture-on-AWS)
-
-------------------------------------------------------------------------
-
-### 🔐 Employee Expense Management System --- AWS DevSecOps
-
-**Django \| Python \| AWS Elastic Beanstalk \| GitHub Actions \|
-SonarQube \| Pylint**
-
-A cloud-based employee expense management application demonstrating an
-end-to-end **DevSecOps software delivery lifecycle**.
-
-Key capabilities: - Role-based employee, manager and finance workflows -
-Multi-level expense approval process - Receipt upload and server-side
-validation - Financial reporting and CSV export - GitHub Actions CI/CD
-pipeline - Pylint static code analysis - SonarQube Cloud security and
-maintainability scanning - AWS Elastic Beanstalk deployment - CSRF
-protection, RBAC, input validation and secure secrets management
-
-🔗 [View Expense Management
-Project](https://github.com/ajayanithaganesan/End-to-End-DevSecOps-Pipeline-for-cloud-based-Employee-Expense-Management-System-on-AWS)
-
-------------------------------------------------------------------------
-
-## 🧠 Enterprise Automation Experience
-
-Before moving deeper into cloud engineering, I worked extensively with
-**VMware Horizon/VDI and enterprise IT operations**, where I developed
-automation and support solutions to reduce manual effort and improve
-operational efficiency.
-
-One of my key projects was **Sapphire**, an AI-enabled HVD
-customer-support chatbot integrating:
-
-`Microsoft Copilot Studio` → `Power Automate` → `PowerShell` →
-`ServiceNow`
-
-The solution provided context-aware support, automated
-troubleshooting/self-healing actions and ServiceNow ticket workflows.
-
-I also developed Power BI and PowerApps solutions for **incident
-reporting, operational analytics and change-request management**.
-
-------------------------------------------------------------------------
-
-## 🎓 Certifications & Learning
-
--   🏆 **AWS Certified Solutions Architect -- Associate**
--   ☁️ Microsoft Azure Fundamentals
--   🤖 Microsoft Azure AI Fundamentals
--   🧠 Develop Generative AI Solutions with Azure OpenAI Service ---
-    AI-050
--   🔧 Kaizen Implementation Certification
--   🎓 MSc Cloud Computing --- National College of Ireland
-
-------------------------------------------------------------------------
-
-## 📚 Currently Focused On
-
-`AWS Cloud Architecture` · `DevOps` · `DevSecOps` ·
-`Serverless Computing` · `Data Engineering` · `AIOps` · `Generative AI`
-· `Infrastructure Automation`
-
-------------------------------------------------------------------------
-
-## 📫 Connect With Me
-
--   💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/)
--   🐙 **GitHub:**
-    [github.com/ajayanithaganesan](https://github.com/ajayanithaganesan)
-
-I'm interested in opportunities involving **Cloud Engineering, DevOps,
-AWS, Infrastructure Automation, AIOps and Cloud Support Engineering**.
-
-------------------------------------------------------------------------
-
-### ⚡ A little about my approach
+---
 
 > **Build it. Automate it. Secure it. Monitor it. Improve it.**
-
-I believe strong cloud engineering is not just about deploying
-infrastructure --- it is about creating systems that are **scalable,
-observable, secure and increasingly automated**.
