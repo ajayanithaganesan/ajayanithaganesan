@@ -1,6 +1,6 @@
 # Hi, I'm Ajay Anitha Ganesan 👋
 
-### Cloud & DevOps Engineer | AWS | VMware | Automation | AI/AIOps
+### Cloud & DevOps Engineer | AWS | Azure | VMware | Automation | AI/AIOps
 
 Cloud Computing postgraduate with **5+ years of enterprise IT infrastructure experience**, specialising in VMware, VDI, automation and technical support. Currently focused on **AWS, Cloud Engineering, DevOps, DevSecOps, Data Engineering and AI/AIOps**.
 
