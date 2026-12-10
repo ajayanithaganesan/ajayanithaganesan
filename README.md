@@ -9,7 +9,7 @@ Cloud Computing postgraduate with **5+ years of enterprise IT infrastructure exp
 **Cloud:** AWS, Azure  
 **DevOps:** Git, GitHub Actions, CI/CD, Docker, DevSecOps  
 **AWS:** Lambda, EC2, S3, DynamoDB, Kinesis, SQS, SNS, CloudWatch, EMR  
-**Programming:** Python, PowerShell, Bash, JavaScript  
+**Programming:** Python, PowerShell
 **Data:** Apache Spark, PySpark, Real-Time Streaming  
 **AI:** Generative AI, LLMs, Ollama, FastAPI, Copilot Studio  
 **Infrastructure:** VMware vSphere, Horizon, VDI/HVD, Active Directory
